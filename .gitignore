@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+.deps/
+.pytest_cache/
+data/
+weights/
